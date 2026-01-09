@@ -1,5 +1,6 @@
 import React from 'react';
 import { HashRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Dashboard from './pages/Dashboard';
 import Inbox from './pages/Inbox';
 import Work from './pages/Work';
@@ -42,6 +43,7 @@ const App: React.FC = () => {
   return (
     <HashRouter>
       <AppRoutes />
+      <SpeedInsights />
     </HashRouter>
   );
 };
