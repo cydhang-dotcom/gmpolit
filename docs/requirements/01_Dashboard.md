@@ -1,0 +1,35 @@
+# 模块需求: 核心看板 (Dashboard)
+
+> **优先级**: P0
+> **涉及页面**: `pages/Dashboard.tsx`
+> **设计风格**: High Fidelity, Modern Clean (Glassmorphism, Soft Shadows)
+
+## 1. 概述
+Dashboard 是总经理的“早安页面”，用于一屏掌握当前时间节点的交付进度与潜在经营风险。要求视觉清爽，信息密度适中。
+
+## 2. 功能组件拆解
+
+### 2.1 顶部导航 (Sticky Header)
+- [x] **视觉效果**: 吸顶时带有高斯模糊 (`backdrop-blur`) 背景。
+- [x] **信息展示**: 显示当前日期（如 DEC 15, FRI）与用户问候。
+
+### 2.2 交付进度时间轴 (Timeline)
+展示本月社保、工资、个税、报税等关键节点的完成情况。
+> [📄 查看详细需求: 交付进度时间轴](./dashboard/timeline.md)
+- [x] **视觉优化**: 
+  - 使用实线/虚线区分过去与未来。
+  - “进行中”节点需有呼吸动效 (Pulse Animation)。
+  - 进度条整合至卡片 Header。
+
+### 2.3 现金流走势环比 (Cash Flow Trend)
+对比本月与上月同期的现金余额走势。
+> [📄 查看详细需求: 现金流走势环比](./dashboard/cash_flow_trend.md)
+- [x] **核心指标**: 突出显示余额总数及 **环比涨跌幅 (MoM)**。
+
+### 2.4 支出构成分析 (Expenditure)
+可视化展示本月人力成本、税费与服务费的资金占比。
+> [📄 查看详细需求: 支出构成分析](./dashboard/expenditure.md)
+
+### 2.5 人员规模趋势 (Personnel)
+展示在职人数及近期人员流动趋势。
+> [📄 查看详细需求: 人员规模趋势](./dashboard/personnel_trend.md)
